@@ -1,6 +1,6 @@
 **Sign In via _username_ and _password_**
 ----
-  Returns a token if signing in succeeded.
+  Returns a bearer token if signing in succeeded.
 
 * **URL**
 
@@ -29,14 +29,11 @@
 * **Error Response:**
 
   * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "Invalid username/password supplied" }`
-
-
-***
+    **Content:** `{ error : "Invalid username/password supplied" } <br /> <br /> <br />
 
 **Sign Up**
 ----
-  Returns a token if signing in succeeded.
+  Signs up and returns a bearer token if signing in succeeded.
 
 * **URL**
 
