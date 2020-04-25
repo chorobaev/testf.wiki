@@ -57,6 +57,7 @@
   `lastname=[string]` <br />
 
   **Optional:**
+
   `email=[string]` <br />
 
 * **Success Response:**
