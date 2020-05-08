@@ -1,5 +1,5 @@
-**Sign In via _username_ and _password_**
-----
+## Sign in via email & password
+
   Returns a bearer token if signing in succeeded.
 
 * **URL**
@@ -31,8 +31,8 @@
   * **Code:** 400 BAD REQUEST <br />
     **Content:** `{ error : "Invalid username/password supplied" } <br /> <br /> <br />
 
-**Sign Up**
-----
+## Sign Up
+
   Signs up and returns a bearer token if signing in succeeded.
 
 * **URL**
