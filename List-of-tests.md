@@ -4,7 +4,7 @@
 
 * **URL**
 
-  /auth/test-list
+  /auth/tests
 
 * **Method:**
 
