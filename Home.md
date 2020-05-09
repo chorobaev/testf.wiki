@@ -1,10 +1,10 @@
 ## Documentation
-* [Models](./Models.md)
-* [Authentication](./Authentication-API.md)
-* [List of tests](./List-of-tests.md)
-* [Test taking](./Test-taking.md)
-* [Profile](./Profile.md)
-* [Test creating](./Test-creating.md)
+* [Models](https://github.com/chorobaev/testf/wiki/Models)
+* [Authentication](https://github.com/chorobaev/testf/wiki/Authentication-API)
+* [List of tests](https://github.com/chorobaev/testf/wiki/List-of-tests)
+* [Test taking](https://github.com/chorobaev/testf/wiki/Test-taking)
+* [Profile](https://github.com/chorobaev/testf/wiki/Profile)
+* [Test creating](https://github.com/chorobaev/testf/wiki/Test-creating)
 
 ## Use cases
 
@@ -29,5 +29,5 @@
 | 2 | List of tests | OK |
 | 3 | Test taking | OK |
 | 4 | Profile | OK |
-| 5 | Test creating | - |
+| 5 | Test creating | OK |
 | 6 | Test editing | - |
