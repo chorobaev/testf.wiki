@@ -2,75 +2,67 @@
 
   Returns a bearer token if signing in succeeded.
 
-* **URL**
+* **URL:**
 
-  /auth/signin
+  `/auth/signin`
 
 * **Method:**
 
   `POST`
-  
-* **URL Params**
-
-  None
 
 * **Data Params**
 
-  **Required:**
+  * **Required:**
 
-  `username=[string]` <br />
-  `password=[string]`
+    `username=[string]` <br />
+    `password=[string]`
 
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ username : "user", token : "BEARER_TOKEN" }`
+  * **Content:** `{ "username": "user", "token": "BEARER_TOKEN" }`
  
 * **Error Response:**
 
   * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "Invalid username/password supplied" } <br /> <br /> <br />
+  * **Content:** `{ "error": "Invalid username/password supplied" } <br /> <br /> <br />
 
 ## Sign Up
 
   Signs up and returns a bearer token if signing in succeeded.
 
-* **URL**
+* **URL:**
 
-  /auth/signup
+  `/auth/signup`
 
 * **Method:**
 
   `POST`
   
-* **URL Params**
+* **Data Params:**
 
-  None
+  * **Required:**
 
-* **Data Params**
+    `username=[string]` <br />
+    `password=[string]` <br />
+    `firstname=[string]` <br />
+    `lastname=[string]` <br />
 
-  **Required:**
+  * **Optional:**
 
-  `username=[string]` <br />
-  `password=[string]` <br />
-  `firstname=[string]` <br />
-  `lastname=[string]` <br />
-
-  **Optional:**
-
-  `email=[string]` <br />
+    `email=[string]` <br />
 
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Content:** `{ username : "user", token : "BEARER_TOKEN" }`
+  * **Content:** `{ "username": "user", "token": "BEARER_TOKEN" }`
  
 * **Error Response:**
 
   * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "username already exists" }`
+  * **Content:** `{ "error": "username already exists" }`
 
   OR
 
   * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "<FIELD> is not provided" }`
+  * **Content:** `{ "error": "<FIELD> is not provided" }`
