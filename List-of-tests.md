@@ -26,13 +26,25 @@
 * **Error Response:**
 
   * **Code:** 400 BAD REQUEST <br />
-    **Content:** `{ error : "Something bad" } <br /> <br /> <br />
+    **Content:** `{ "error": "Something bad happened" } <br /> <br /> <br />
 
 ---
 
-**Test format**
-```json
+**Test:**
+```
 {
-  "title": 
+  "id": [long],
+  "hostId": [long],
+  "title": [string],
+  "summary": [string],
+  "type": [int],
+  "score": [int],
+  "published": [bool],
+  "createdAt": [date],
+  "updatedAt": [date],
+  "publishedAt": [date],
+  "startsAt": [date],
+  "endsAt": [date],
+  "content": [string]
 }
 ```
