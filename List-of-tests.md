@@ -11,13 +11,12 @@
   `GET`
 
 * **Headers:**
-  
-  `token=[string]` 
+
+  * **Required:** `token: String` 
   
 * **URL Params:**
 
-  * **Optional:**
-    `len=[int] // default is 20`
+  * **Optional:** `len: String // default is 20`
 
 * **Success Response:**
 
@@ -27,25 +26,5 @@
 * **Error Response:**
 
   * **Code:** 400 BAD REQUEST <br />
-  * **Content:** `{ "error": "Something bad happened" }` <br /> <br /> <br />
-
-## Models
-
-**Test:**
-```
-{
-  id=[long],
-  hostId=[long],
-  title=[string],
-  summary=[string],
-  type=[int],
-  score=[int],
-  published=[bool],
-  createdAt=[date],
-  updatedAt=date],
-  publishedAt=[date],
-  startsAt=[date],
-  endsAt=[date],
-  content=[string]
-}
-```
+  * **Content:** `{ error: String }`
+  * **Example:** `{ "error": "Something bad happened" }` <br /> <br />

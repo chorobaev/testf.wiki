@@ -12,20 +12,25 @@
 
 * **Data Params**
 
-  * **Required:**
-
-    `username=[string]` <br />
-    `password=[string]`
+  * **Required:** `username: String, password: String`
 
 * **Success Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ "username": "user", "token": "BEARER_TOKEN" }`
+  * **Content:** `{ username: String, token: String}`
+  * **Example:** 
+      ```json
+      { 
+        "username": "user", 
+        "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyIiwicm9sZXMiOlsiUk9MRV9VU0VSIl0sImlhdCI6MTU4NzgwNTc4OCwiZXhwIjoxNTg3ODA5Mzg4fQ.-Ks9bIBQKdTWZkeDO6-OiRueIgk8WFRXQGveZSAqLCk"
+      }
+      ```
  
 * **Error Response:**
 
   * **Code:** 400 BAD REQUEST <br />
-  * **Content:** `{ "error": "Invalid username/password supplied" } <br /> <br /> <br />
+  * **Content:** `{ error: String }`
+  * **Example:** `{ "error": "Invalid username/password supplied" }` <br /> <br />
 
 ## Sign Up
 
@@ -41,28 +46,19 @@
   
 * **Data Params:**
 
-  * **Required:**
+  * **Required:** `username: String, password: String, firstName: String, lastName: String`
 
-    `username=[string]` <br />
-    `password=[string]` <br />
-    `firstname=[string]` <br />
-    `lastname=[string]` <br />
-
-  * **Optional:**
-
-    `email=[string]` <br />
+  * **Optional:** `email: String`
 
 * **Success Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ "username": "user", "token": "BEARER_TOKEN" }`
+  * **Content:** `{ username: String, token: String }`
+  * **Example:** `{ "username": "user", "token": "BEARER_TOKEN" }`
  
 * **Error Response:**
 
   * **Code:** 400 BAD REQUEST <br />
-  * **Content:** `{ "error": "username already exists" }`
-
-  OR
-
-  * **Code:** 400 BAD REQUEST <br />
-  * **Content:** `{ "error": "<FIELD> is not provided" }`
+  * **Content:** `{ error: String }`
+  * **Example:** `{ "error": "username already exists" }` OR 
+  `{ "error": "<FIELD> is not provided" }`
