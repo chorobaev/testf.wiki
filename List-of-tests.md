@@ -10,13 +10,13 @@
 
   `GET`
 
-* **Headers**
+* **Headers:**
   
   `token=[string]` 
   
-* **URL Params**
+* **URL Params:**
 
-  None
+  `len=[int] // default is 20`
 
 * **Success Response:**
 
