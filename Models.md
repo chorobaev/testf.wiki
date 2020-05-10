@@ -8,7 +8,7 @@
     middleName: String?,
     lastName: String,
     moblie: String?,
-    email: String,
+    username: String,
     passwordHash: String,
     host: Boolean,
     registeredAt: Date,

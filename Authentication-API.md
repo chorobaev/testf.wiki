@@ -48,8 +48,6 @@
 
   * **Required:** `username: String, password: String, firstName: String, lastName: String`
 
-  * **Optional:** `email: String`
-
 * **Success Response:**
 
   * **Code:** 200 <br />

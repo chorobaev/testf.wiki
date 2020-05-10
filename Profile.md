@@ -1,6 +1,6 @@
 ## Get user profile
    
-   Returns a bearer token if signing in succeeded.
+   Returns a user information.
    
    * **URL:**
    

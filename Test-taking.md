@@ -25,9 +25,9 @@
   * **Content:** `{ error: String }`
   * **Example:** `{ "error": "Test is not available" }` <br /> <br />
    
-## Sending a test result
+## Sending the test result
 
-  Returns a test result by provide answer ids.
+  Returns the test result by provide answer ids.
 
 * **URL:**
 
