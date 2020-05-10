@@ -1,10 +1,10 @@
 ## Taking a test
 
-  Returns list of questions by test id.
+  Starts the test and returns list of questions by test id.
 
 * **URL:**
 
-  `/auth/tests/{testId}`
+  `/auth/tests/{testId}/start`
 
 * **Method:**
 

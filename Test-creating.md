@@ -4,11 +4,11 @@
 
 * **URL:**
 
-  `/auth/tests/add`
+  `/auth/tests`
 
 * **Method:**
 
-  `POST`
+  `PUT`
   
 * **Headers:**
 
@@ -42,7 +42,7 @@
 
   * **Code:** 400 BAD REQUEST <br />
   * **Content:** `{ error: String }`
-  * **Example:** `{ "error": "Unauthorized to create tests" }` <br /> <br />
+  * **Example:** `{ "error": "Unauthorized to add tests" }` <br /> <br />
 
 
 ## Add questions to the test
@@ -51,11 +51,11 @@
 
 * **URL:**
 
-  `/auth/tests/{testId}/questions/add`
+  `/auth/tests/{testId}/questions`
 
 * **Method:**
 
-  `POST`
+  `PUT`
   
 * **Headers:**
 
@@ -91,7 +91,7 @@
 
   * **Code:** 400 BAD REQUEST <br />
   * **Content:** `{ error: String }`
-  * **Example:** `{ "error": "Unauthorized to create tests" }` <br /> <br />
+  * **Example:** `{ "error": "Unauthorized to add tests" }` <br /> <br />
   
 ## Add answers to the question
 
@@ -99,11 +99,11 @@
 
 * **URL:**
 
-  `/auth/tests/{testId}/questions/{questionId}/answers/add`
+  `/auth/tests/{testId}/questions/{questionId}/answers`
 
 * **Method:**
 
-  `POST`
+  `PUT`
   
 * **Headers:**
 
@@ -137,4 +137,4 @@
 
   * **Code:** 400 BAD REQUEST <br />
   * **Content:** `{ error: String }`
-  * **Example:** `{ "error": "Unauthorized to create tests" }` <br /> <br />
+  * **Example:** `{ "error": "Unauthorized to add tests" }` <br /> <br />

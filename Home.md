@@ -5,6 +5,7 @@
 * [Test taking](https://github.com/chorobaev/testf/wiki/Test-taking)
 * [Profile](https://github.com/chorobaev/testf/wiki/Profile)
 * [Test creating](https://github.com/chorobaev/testf/wiki/Test-creating)
+* [Test updating](https://github.com/chorobaev/testf/wiki/Test-updating.md)
 
 ## Use cases
 
@@ -30,4 +31,4 @@
 | 3 | Test taking | OK |
 | 4 | Profile | OK |
 | 5 | Test creating | OK |
-| 6 | Test editing | - |
+| 6 | Test updating | OK |
