@@ -99,7 +99,7 @@
 
 * **URL:**
 
-  `/tests/{testId}/questions/{questionId}/answers`
+  `/tests/questions/{questionId}/answers`
 
 * **Method:**
 
