@@ -10,7 +10,6 @@
     moblie: String?,
     username: String,
     passwordHash: String,
-    host: Boolean,
     registeredAt: Date,
     lastLogin: Date?,
     intro: String?,

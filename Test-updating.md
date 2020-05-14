@@ -4,7 +4,7 @@
 
 * **URL:**
 
-  `/auth/tests/{testId}`
+  `/tests/{testId}`
 
 * **Method:**
 
@@ -47,7 +47,7 @@
 
 * **URL:**
 
-  `/auth/tests/{testId}/questions/{questionId}`
+  `/tests/{testId}/questions/{questionId}`
 
 * **Method:**
 
@@ -86,7 +86,7 @@
 
 * **URL:**
 
-  `/auth/tests/{testId}/questions/{questionId}/answers/{answerId}`
+  `/tests/{testId}/questions/{questionId}/answers/{answerId}`
 
 * **Method:**
 

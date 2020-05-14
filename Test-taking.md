@@ -4,7 +4,7 @@
 
 * **URL:**
 
-  `/auth/tests/{testId}/start`
+  `/tests/{testId}/start`
 
 * **Method:**
 
@@ -31,7 +31,7 @@
 
 * **URL:**
 
-  `/auth/tests/{testId}/finish`
+  `/tests/{testId}/finish`
 
 * **Method:**
 

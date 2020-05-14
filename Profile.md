@@ -4,7 +4,7 @@
    
    * **URL:**
    
-     `/auth/users/{userId}`
+     `/users/{userId}`
    
    * **Method:**
    

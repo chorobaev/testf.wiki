@@ -46,7 +46,20 @@
   
 * **Data Params:**
 
-  * **Required:** `username: String, password: String, firstName: String, lastName: String`
+  * **Required:** 
+  ```
+  username: String, 
+  password: String, 
+  firstName: String
+  ```
+  
+  * **Optional:**
+  ```
+  middleName: String,
+  lastName: String,
+  host: Boolean,
+  mobile: String
+  ```
 
 * **Success Response:**
 

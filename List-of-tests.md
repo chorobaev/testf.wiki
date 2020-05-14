@@ -4,7 +4,7 @@
 
 * **URL:**
 
-  `/auth/tests`
+  `/tests`
 
 * **Method:**
 
@@ -16,7 +16,11 @@
   
 * **URL Params:**
 
-  * **Optional:** `len: String // default is 20`
+  * **Optional:** 
+  ```
+  size: String // default is 20
+  userId: Long // returns tests of specific host
+  ```
 
 * **Success Response:**
 
@@ -36,7 +40,7 @@
 
 * **URL:**
 
-  `/auth/tests/{testId}`
+  `/tests/{testId}`
 
 * **Method:**
 
