@@ -8,7 +8,7 @@
 
 * **Method:**
 
-  `UPDATE`
+  `PUT`
   
 * **Headers:**
 
@@ -47,11 +47,11 @@
 
 * **URL:**
 
-  `/tests/{testId}/questions/{questionId}`
+  `/tests/questions/{questionId}`
 
 * **Method:**
 
-  `UPDATE`
+  `PUT`
   
 * **Headers:**
 
@@ -86,11 +86,11 @@
 
 * **URL:**
 
-  `/tests/{testId}/questions/{questionId}/answers/{answerId}`
+  `/tests/questions/answers/{answerId}`
 
 * **Method:**
 
-  `UPDATE`
+  `PUT`
   
 * **Headers:**
 
