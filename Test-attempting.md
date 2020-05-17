@@ -1,10 +1,10 @@
-## Taking a test
+## Attempt a test
 
-  Starts the test and returns list of questions by test id.
+  Starts a test and returns list of questions by test id.
 
 * **URL:**
 
-  `/tests/{testId}/start`
+  `/attempt/{testId}`
 
 * **Method:**
 
@@ -17,7 +17,14 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `{ test: Test, questions: [ Question, ... ] }`
+  * **Content:** 
+    ```
+    {   
+        attemptId: Long,
+        test:Test::fields, 
+        questions: [ Question, ... ] 
+    }
+    ```
  
 * **Error Response:**
 
@@ -25,13 +32,13 @@
   * **Content:** `{ error: String }`
   * **Example:** `{ "error": "Test is not available" }` <br /> <br />
    
-## Sending the test result
+## Finishing an attempt
 
-  Returns the test result by provide answer ids.
+  Returns an attempt result by provided answer ids.
 
 * **URL:**
 
-  `/tests/{testId}/finish`
+  `/attempt/{attemptId}`
 
 * **Method:**
 
@@ -48,7 +55,19 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-  * **Content:** `Take`
+  * **Content:** 
+    ```
+    {
+        attemptId: Long,
+        testId: Long,
+        testTitle: String,
+        totalQuestions: Integer,
+        answerQuestions: Integer,
+        totalScore: Integer,
+        earnedScore: Integer,
+        summary: String
+    }
+    ```
  
 * **Error Response:**
 

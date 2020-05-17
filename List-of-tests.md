@@ -34,9 +34,9 @@
   * **Example:** `{ "error": "Something bad happened" }` <br /> <br />
   
   
-## Get the test
+## Get a test by id
 
-  Returns list of questions by test id. Only for host users.
+  Returns list of questions by test id. Only for host users for review.
 
 * **URL:**
 

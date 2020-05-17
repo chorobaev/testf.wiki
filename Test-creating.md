@@ -1,4 +1,4 @@
-## Create a test
+## Create a new test
 
   Creates a test hosted on the user.
 
@@ -45,9 +45,9 @@
   * **Example:** `{ "error": "Unauthorized to add tests" }` <br /> <br />
 
 
-## Add questions to the test
+## Add new questions to the test
 
-  Adds questions to the specified test.
+  Adds new questions to the specified test.
 
 * **URL:**
 
@@ -93,9 +93,9 @@
   * **Content:** `{ error: String }`
   * **Example:** `{ "error": "Unauthorized to add tests" }` <br /> <br />
   
-## Add answers to the question
+## Add new answers to a question
 
-  Adds answers to the specified question.
+  Adds new answers to a specified question.
 
 * **URL:**
 

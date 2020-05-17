@@ -67,7 +67,7 @@
 }
 ```
 
-**Take:**
+**Attempt:**
 ```
 {
     id: Long,
@@ -84,7 +84,7 @@
 }
 ```
 
-**TakeAnswer:**
+**AttemptAnswer:**
 ```
 {
     id: Long,

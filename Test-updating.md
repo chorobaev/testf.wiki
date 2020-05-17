@@ -1,6 +1,6 @@
-## Update the test
+## Update a test by id
 
-  Updates the specified test.
+  Updates a specified test.
 
 * **URL:**
 
@@ -41,9 +41,9 @@
   * **Example:** `{ "error": "Unauthorized to update tests" }` <br /> <br />
 
 
-## Update the question
+## Update a question by id
 
-  Updates the specified question.
+  Updates a specified question.
 
 * **URL:**
 
@@ -80,9 +80,9 @@
   * **Content:** `{ error: String }`
   * **Example:** `{ "error": "Unauthorized to update tests" }` <br /> <br />
   
-## Update the answer
+## Update an answer by id
 
-  Updates the specified answer.
+  Updates a specified answer.
 
 * **URL:**
 
