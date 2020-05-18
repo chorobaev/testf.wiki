@@ -74,3 +74,37 @@
   * **Code:** 400 BAD REQUEST <br />
   * **Content:** `{ error: String }`
   * **Example:** `{ "error": "Submitting not started test" }` <br /> <br />
+  
+## Getting a list of tests
+
+  Returns a list of available test for the current user.
+
+* **URL:**
+
+  `/attempt/history`
+
+* **Method:**
+
+  `GET`
+
+* **Headers:**
+
+  * **Required:** `token: String` 
+  
+* **URL Params:**
+
+  * **Optional:** 
+  ```
+  size: String // default is 20
+  ```
+
+* **Success Response:**
+
+  * **Code:** 200 <br />
+  * **Content:** `[ Attempt, ... ]`
+ 
+* **Error Response:**
+
+  * **Code:** 400 BAD REQUEST <br />
+  * **Content:** `{ error: String }`
+  * **Example:** `{ "error": "Something bad happened" }` <br /> <br />
