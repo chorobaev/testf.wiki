@@ -1,5 +1,7 @@
 ## Models
 
+![Diagram](images/models_diagram.png)
+
 **User:**
 ```
 {
