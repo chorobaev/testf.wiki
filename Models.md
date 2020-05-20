@@ -1,4 +1,6 @@
-## Models
+[Vertabelo](https://www.vertabelo.com) data modeler was used to design DB. <br />
+P.S: Vertabelo's free trial period was finished earlier than I expected.
+So access to edit was lost. And some tables left with their old names.
 
 ![Diagram](images/models_diagram.png)
 
